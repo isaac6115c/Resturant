@@ -1,0 +1,178 @@
+body {
+  background-color: rgb(252, 221, 96);
+}
+.main{
+  margin: 20px;
+}
+#burgerfont {
+  /*bobs burger font */
+  color: rgb(250, 31, 25);
+  font-family: cursive;
+  font-size: 2cm;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 400;
+  font-style: normal;
+    text-shadow: 
+    -2px -2px 0 black,  
+     2px -2px 0 black,  
+    -2px  2px 0 black,  
+     2px  2px 0 black;
+}
+#burgerfontm {
+  /*bobs burger font  for menu*/
+  color: rgb(250, 31, 25);
+  font-family: monospace;
+  font-size: 1cm;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 400;
+  font-style: normal;
+    text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,  
+    -1px  1px 0 black,  
+     1px  1px 0 black;
+}
+#tagfont {
+font-family: cursive;
+font-weight: bold;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+.logo h1{
+  margin-bottom: 0;
+}
+.burger-img { 
+  height: 3.4cm;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+ .nav ul {
+  display: flex;
+      list-style: none;
+      display: inline-block;
+      flex-direction: row;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+.nav ul li{
+background-color: rgb(250, 31, 25);
+  display: inline-block;
+  gap: 10px;
+  margin: 10px;
+  border-style: solid;
+  border-color: black;
+  padding: 5px;
+  border-radius: 10px;
+  font-family: monospace;
+  font-size: .6cm;
+}
+.nav a{
+  text-decoration: none;
+  color: black;
+}
+.tag{
+  margin-top: 0;
+}
+.nav ul li a:hover{
+  color: rgb(252, 221, 96);
+}
+
+.footer p {
+  display: flex;
+  font-family: cursive;
+  text-align: center;
+  justify-content: center;
+}
+.footer{
+  text-align: center;
+}
+.reservation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.info{
+  background-color: white;
+  border:solid black;
+  width: 70%;
+  border-radius: 40px;
+  padding: 40px;
+  margin: auto;
+  font-family: monospace, 'Times New Roman', Times, serif;
+  font-size: 1em;
+
+}
+/* Pointer not working */
+#submitbutton{
+  color: black;
+  background-color: red;
+  font-family: cursive;
+  border-radius: 10px;
+  border: solid black;
+  padding: 5px;
+  font-family: monospace;
+  font-size: .6cm;
+  cursor: pointer;
+}
+#submitbutton:hover{
+  color: rgb(252, 221, 96);
+}
+.hours{
+display: flex;
+justify-content: center;
+align-content: center;
+font-family: cursive;
+}
+
+.hours td {
+  padding: 10px;
+}
+.hours th {
+  padding: 10px;
+  font-weight: bold;
+  font-size: 1cm
+}
+.lunch{
+  width: 100%;
+  table-layout: fixed;
+  text-align: left;
+}
+.lunch th{
+  padding-bottom: .5cm;
+}
+.lunch td{
+  word-wrap: break-word;
+  padding-right:  1.5cm;
+  padding-bottom: .5cm;
+}
+.menu{
+  border:solid black;
+  border-radius: 40px;
+  padding: .3cm;
+  margin: .5cm;
+  font-family: cursive;
+
+}
+.lunch img{
+  max-width: 2.5cm;
+  width: auto;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Bobs Burgers</title>
+</head>
+<body>
+    <header class="header-container">
+        <div class="logo">
+            <h1 id="burgerfont">Bob's Burgers</h1>
+            <img src="images/burger.png" alt="Burger logo" class="burger-img">
+        </div>
+        <!--Tag line in header-->
+        <div class="tag">
+            <p id="tagfont">You want some burgers and fries? yeah you tell me no lies.</p>
+        </div>
+        <div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>   
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="hours.html">Hours</a></li>
+                    <li><a href="reservetable.html">Reserve a Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<main>
+    <!--Reservation-->
+    <form id="Reservation form" onsubmit="return flase;">
+        <section class="info" id="tagfont">
+            <label for="count">How big is your party?
+                <select type="number" id="count" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8+">8+</option>
+                </select><br><br>
+            </label>
+            <label for="day"> what day you be joining us?
+                <input type="date" id="day" required min="2025-09-24"><br><br>
+            </label>
+            <label for="time"> what time will you be here at?
+                <select id="time" name="time" required>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="11:30">11:30 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="12:30">12:30 PM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="13:30">1:30 PM</option>
+                    <option value="14:00">2:00 PM</option>
+                    <option value="14:30">2:30 PM</option>
+                    <option value="15:00">3:00 PM</option>
+                    <option value="15:30">3:30 PM</option>
+                    <option value="16:00">4:00 PM</option>
+                    <option value="16:30">4:30 PM</option>
+                    <option value="17:00">5:00 PM</option>
+                    <option value="17:30">5:30 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="18:30">6:30 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                </select><br><br>
+            </label>
+            <label for="name">Name:
+                <input type="text" id="name" name="name" placeholder="Enter Your Name" required><br><br>
+            </label><br>
+            <label for="email">Email:
+                <input type="email" id="email" name="email" required placeholder="Enter Your Email"><br><br>
+            </label><br>
+            <button type="submit" id="submitbutton"> Request a Table</button>
+        </section>
+    </form>
+</main>
+    <footer class="footer">
+        <div>
+            <p>This is art please don't sue me 20th Centry Fox</p>
+        </div>
+    </footer>
+</body>
+</html>
